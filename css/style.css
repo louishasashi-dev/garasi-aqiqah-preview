@@ -591,6 +591,18 @@ p {
   color: var(--muted);
   line-height: 1.85;
 }
+
+.about-copy .about-catering-list {
+  list-style: disc;
+  margin: 0 0 16px;
+  padding-left: 24px;
+  color: var(--muted);
+  line-height: 1.85;
+}
+
+.about-copy .about-catering-list li {
+  margin-bottom: 6px;
+}
 .about-copy strong {
   color: var(--ink);
 }
@@ -933,46 +945,6 @@ p {
   font-size: 0.92rem;
   margin: 0;
 }
-
-.menu-layout {
-  display: block;
-}
-.menu-grid {
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin-bottom: 28px;
-}
-.menu-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 18px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 22px 24px;
-}
-.menu-icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: var(--cream);
-  color: var(--gold-dark);
-}
-.menu-icon svg {
-  width: 26px;
-  height: 26px;
-}
-.menu-card h3 {
-  font-size: 1.28rem;
-  margin: 0 0 6px;
-}
-.menu-card p {
-  color: var(--muted);
-  font-size: 0.92rem;
-  margin: 0;
-}
 .menu-visual-stack {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -999,25 +971,6 @@ p {
   color: var(--muted);
   text-align: center;
   padding-top: 10px;
-}
-.menu-card-carousel .coverflow-nav {
-  display: none;
-}
-.menu-card-carousel .coverflow-viewport {
-  overflow: visible;
-}
-.menu-card-carousel .menu-grid {
-  display: grid !important;
-  width: 100%;
-  min-width: 0;
-  margin: 0 0 28px;
-  padding: 0;
-}
-.menu-card-carousel .menu-grid > * {
-  display: flex;
-  flex: initial;
-  transform: none;
-  opacity: 1;
 }
 .menu-categories {
   display: grid;
@@ -2132,27 +2085,6 @@ p {
   }
 }
 
-@media (min-width: 901px) and (max-width: 1100px) {
-  .menu-card {
-    padding: 18px;
-    gap: 12px;
-  }
-  .menu-icon {
-    flex-basis: 40px;
-    height: 40px;
-  }
-  .menu-icon svg {
-    width: 22px;
-    height: 22px;
-  }
-  .menu-card h3 {
-    font-size: 1.12rem;
-  }
-  .menu-card p {
-    font-size: 0.86rem;
-  }
-}
-
 @media (max-width: 900px) {
   .charity-grid {
     grid-template-columns: 1fr;
@@ -2263,9 +2195,6 @@ p {
   }
   .tentang-section .about-visual {
     order: 0;
-  }
-  .menu-grid {
-    grid-template-columns: 1fr;
   }
   .menu-visual-stack {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2397,9 +2326,6 @@ p {
   .reason-card {
     padding: 22px;
   }
-  .menu-card {
-    padding: 18px;
-  }
   .gallery-grid {
     columns: 1;
   }
@@ -2466,14 +2392,6 @@ p {
   .header-cta {
     padding: 9px 10px;
     font-size: 0.78rem;
-  }
-  .menu-card {
-    gap: 12px;
-    padding: 16px;
-  }
-  .menu-icon {
-    flex-basis: 40px;
-    height: 40px;
   }
 }
 
@@ -2552,49 +2470,10 @@ p {
   }
 }
 
-@media (min-width: 768px) and (max-width: 900px) {
-  .menu-card-carousel .menu-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .menu-card-carousel .menu-grid > .coverflow-item {
-    transform: none;
-    opacity: 1;
-  }
-}
-
 @media (max-width: 640px) {
   .coverflow-track {
     --coverflow-slide: 64vw;
     gap: 10px;
-  }
-  .menu-card-carousel .coverflow-nav {
-    display: grid !important;
-  }
-  .menu-card-carousel .coverflow-viewport {
-    overflow-x: auto;
-  }
-  .menu-card-carousel .menu-grid {
-    --coverflow-slide: 78vw;
-    display: flex !important;
-    width: max-content;
-    min-width: 100%;
-    margin-bottom: 28px;
-    padding: 18px calc((100% - var(--coverflow-slide)) / 2) 30px;
-    gap: 10px;
-  }
-  .menu-card-carousel .menu-grid > * {
-    display: flex;
-    flex: 0 0 var(--coverflow-slide);
-    transform: scale(0.88);
-    opacity: 0.58;
-  }
-  .menu-card-carousel .menu-grid > .is-active {
-    transform: scale(1);
-    opacity: 1;
-  }
-  .menu-card-carousel .menu-grid > .is-neighbor {
-    transform: scale(0.93);
-    opacity: 0.78;
   }
   .menu-photo-grid,
   .menu-category-tulang .menu-photo-grid {
@@ -2631,12 +2510,10 @@ p {
     gap: 10px;
   }
   .about-reason-carousel .coverflow-prev,
-  .menu-card-carousel .coverflow-prev,
   .reason-carousel .coverflow-prev {
     left: -16px;
   }
   .about-reason-carousel .coverflow-next,
-  .menu-card-carousel .coverflow-next,
   .reason-carousel .coverflow-next {
     right: -18px;
   }
